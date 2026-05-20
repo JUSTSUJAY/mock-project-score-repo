@@ -1,0 +1,23 @@
+{
+  "name": "taskwise-ai-mock-project",
+  "version": "1.0.0",
+  "description": "Mock repo for Project Score Assessor testing",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "bcryptjs": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "jsonwebtoken": "latest",
+    "openai": "latest",
+    "pg": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "vitest": "latest"
+  }
+}
